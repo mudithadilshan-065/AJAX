@@ -1,0 +1,167 @@
+.send {
+    position: absolute;
+    width: 300px;
+    height: 50px;
+    color: rgb(255, 255, 255);
+    font-size: 40px;
+    background-color: rgb(47, 0, 255);
+    border: none;
+    border-radius: 50px;
+    margin-top: 130px;
+    align-items: center;
+    margin-left: 130px;
+    cursor: pointer;
+    font-weight: bold;
+}
+.send:hover{
+
+    background-color: rgb(255, 255, 255);
+    color: rgb(0, 8, 255);
+    transition-duration: 100ms;
+}
+.background{background-image:url("360_F_724001193_eKGDuOZwvJoLt2zYHQQuFyyf2kQh7qEP.jpg"); 
+    background-size:100%;}
+
+.temp{
+    position: absolute;
+    width: 400px;
+    height: 50px;
+    color: rgb(255, 255, 255);
+    font-size: 40px;
+    background-color: rgb(47, 0, 255);
+    border: none;
+    border-radius: 10px;
+    margin-top: 200px;
+    align-items: center;
+    margin-left: 80px;
+    cursor: pointer;
+    font-weight: bold;
+}
+.temp:hover{
+
+    background-color: rgb(0, 255, 51);
+    color: rgb(0, 0, 0);
+    transition-duration: 100ms;
+}
+.weather{ 
+    position: absolute;
+    width: 400px;
+    height: 50px;
+    color: rgb(255, 255, 255);
+    font-size: 40px;
+    background-color: rgb(47, 0, 255);
+    border: none;
+    border-radius: 10px;
+    margin-top: 300px;
+    align-items: center;
+    margin-left: 80px;
+    cursor: pointer;
+    font-weight: bold;
+} 
+.weather:hover{
+
+    background-color: rgb(238, 255, 0);
+    color: rgb(0, 0, 0);
+    transition-duration: 100ms;
+}
+.windspeed{ 
+    position: absolute;
+    width: 400px;
+    height: 50px;
+    color: rgb(255, 255, 255);
+    font-size: 40px;
+    border: none;
+    border-radius: 10px;
+    margin-top: 400px;
+    align-items: center;
+    background-color: rgb(47, 0, 255);
+    margin-left: 80px;
+    cursor: pointer;
+    font-weight: bold;
+} 
+
+.windspeed:hover{
+
+    background-color: rgb(225, 0, 255);
+    color: rgb(0, 0, 0);
+    transition-duration: 100ms;
+}
+.latitude{
+
+ position: absolute;
+  background-color:  rgb(234, 255, 0);
+    width: 110px;
+    height: 35px;
+    color: rgb(255, 0, 0);
+    font-size: 30px;
+    border: none;
+    border-radius: 10px;
+    align-items: center;
+    margin-left: 80px;
+    cursor: pointer;
+    font-weight: bold;
+     margin-top: 40px;
+}
+
+.longitude{
+
+ position: absolute;
+  background-color: rgb(234, 255, 0);
+    width: 130px;
+    height: 35px;
+    color: rgb(255, 0, 0);
+    font-size: 30px;
+    border: none;
+    border-radius: 10px;
+    align-items: center;
+    margin-left: 80px;
+    cursor: pointer;
+    font-weight: bold;
+     margin-top: 80px;
+}
+
+.lati{
+    position: absolute;
+ margin-left: 200px;
+ margin-top: 50px;
+
+}
+.long{
+     position: absolute;
+ margin-left: 220px;
+ margin-top: 90px;
+
+}
+
+.gif{
+    position: absolute;
+height: 300px;
+position: absolute;
+margin-left: 900px;
+margin-top: 170px;
+
+
+}
+.gif1{
+    position: absolute;
+height: 300px;
+position: absolute;
+margin-left: 850px;
+margin-top: -70px;
+
+
+}
+.gif2{
+    position: absolute;
+height: 300px;
+position: absolute;
+margin-left: 550px;
+margin-top: 60px;
+}
+.gif3{
+    position: absolute;
+height: 300px;
+position: absolute;
+margin-left: 10px;
+margin-top: 150px;
+}
